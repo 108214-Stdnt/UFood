@@ -1,0 +1,92 @@
+"""Menu boards copied from the three real stalls (name, price in RM, section, photo file).
+
+Photos live in assets/photos. Edit a price or a dish here and the website, text menu
+and slider all update.
+"""
+
+# Gerai Pak Abu Western
+PAK_ABU_MENU = [
+    ("Nasi Ayam Penyet", 10, "Nasi sets", "pa_penyet.jpg"),
+    ("Nasi Ayam Penyet Bajet", 7, "Nasi sets", "pa_penyet_bajet.jpg"),
+    ("Chicken Grill Set A", 10, "Nasi sets", "pa_grill_a.jpg"),
+    ("Chicken Grill Set B", 10, "Nasi sets", "pa_grill_b.jpg"),
+    ("Chicken Grill Set C", 12, "Nasi sets", "pa_grill_c.jpg"),
+    ("Chicken Salad Set A", 9, "Nasi sets", "pa_salad_a.jpg"),
+    ("Chicken Salad Set B", 9, "Nasi sets", "pa_salad_b.jpg"),
+    ("Chicken Salad Set C", 11, "Nasi sets", "pa_salad_c.jpg"),
+    ("Spaghetti Bolognese", 5, "Spaghetti", "pa_bolo.jpg"),
+    ("Spaghetti Carbonara", 5, "Spaghetti", "pa_carbo.jpg"),
+    ("Spaghetti Bolognese + Chicken Fillet + Fries", 10, "Spaghetti", "pa_bolo_fillet.jpg"),
+    ("Spaghetti Carbonara + Chicken Fillet + Fries", 10, "Spaghetti", "pa_carbo_fillet.jpg"),
+    ("Spaghetti Bolognese + Chicken Grill + Fries", 12, "Spaghetti", "pa_bolo_grill.jpg"),
+    ("Spaghetti Carbonara + Chicken Grill + Fries", 12, "Spaghetti", "pa_carbo_grill.jpg"),
+    ("Fries", 6, "Sides", "pa_fries.jpg"),
+    ("Grill Meatball with Fries", 10, "New menu", "pa_meatball.jpg"),
+]
+
+# Yatt's Kitchen
+YATTS_MENU = [
+    ("Laksa Sarawak", 8, "Noodles & soup", "y_laksa_sarawak.jpg"),
+    ("Laksa Penang", 8, "Noodles & soup", "y_laksa_penang.jpg"),
+    ("Laksam", 8, "Noodles & soup", "y_laksam.jpg"),
+    ("Bihun Sup", 8, "Noodles & soup", "y_bihun.jpg"),
+    ("Kuey Teow Sup", 8, "Noodles & soup", "y_kuey_teow.jpg"),
+    ("Mee Sup", 8, "Noodles & soup", "y_mee_sup.jpg"),
+    ("Wantan Sup", 8, "Noodles & soup", "y_wantan.jpg"),
+    ("Mee Wantan Sup", 10, "Noodles & soup", "y_wantan.jpg"),
+    ("Mee Jawa (Biasa)", 8, "Noodles & soup", "y_mee_jawa.jpg"),
+    ("Mee Jawa (Special)", 10, "Noodles & soup", "y_mee_jawa.jpg"),
+    ("Bakso Daging / Ayam (Biasa)", 8, "Noodles & soup", "y_bakso.jpg"),
+    ("Bakso Daging / Ayam (Special)", 10, "Noodles & soup", "y_bakso.jpg"),
+    ("Nasi Ayam Roasted / Steam (Biasa)", 8, "Nasi ayam", "y_nasi_ayam.jpg"),
+    ("Nasi Ayam Roasted / Steam (Special)", 10, "Nasi ayam", "y_nasi_ayam.jpg"),
+    ("Nasi Ayam Crispy", 8, "Nasi ayam", "y_crispy.jpg"),
+    ("Nasi Ayam Korea", 10, "Nasi ayam", "y_korea.jpg"),
+    ("Nasi Ayam Balado", 10, "Nasi ayam", "y_balado.jpg"),
+    ("Nasi Ayam Penyet", 10, "Nasi ayam", "y_penyet.jpg"),
+    ("Nasi Ayam Masak Lemak Cili Api", 10, "Nasi ayam", "y_mlca.jpg"),
+    ("Kuih Tako (per piece)", 0.5, "Kuih", "y_kuih.jpg"),
+]
+
+# Alfresco Corner @ UNIMAS
+ALFRESCO_MENU = [
+    ("Chicken Chop", 21, "Mains", "af_chicken_chop.jpg"),
+    ("Cheesy Chicken Chop", 22, "Mains", "af_cheesy_chop.jpg"),
+    ("Lamb Chop", 33, "Mains", "af_lamb_chop.jpg"),
+    ("Fish & Chips", 18, "Mains", "af_fish_chips.jpg"),
+    ("Chicken Goreng Original (Single)", 16, "Mains", "af_goreng_orig.jpg"),
+    ("Chicken Goreng Original (Double)", 22, "Mains", "af_goreng_orig.jpg"),
+    ("Chicken Goreng Spicy (Single)", 16, "Mains", "af_goreng_spicy.jpg"),
+    ("Chicken Goreng Spicy (Double)", 22, "Mains", "af_goreng_spicy.jpg"),
+    ("Chicken Chop Mushroom Sauce Rice", 13.99, "Mealtime", "af_cc01.jpg"),
+    ("Chicken Chop Blackpepper Sauce Rice", 13.99, "Mealtime", "af_cc02.jpg"),
+    ("Chicken Chop Mushroom Sauce Pasta", 13.99, "Mealtime", "af_cc03.jpg"),
+    ("Chicken Chop Blackpepper Sauce Pasta", 13.99, "Mealtime", "af_cc04.jpg"),
+    ("Lamb Chop Mushroom Sauce Rice", 14.99, "Mealtime", "af_lc01.jpg"),
+    ("Lamb Chop Blackpepper Sauce Rice", 14.99, "Mealtime", "af_lc02.jpg"),
+    ("Lamb Chop Mushroom Sauce Pasta", 14.99, "Mealtime", "af_lc03.jpg"),
+    ("Lamb Chop Blackpepper Sauce Pasta", 14.99, "Mealtime", "af_lc04.jpg"),
+    ("Fish & Chips Tartar Sauce Rice", 11.99, "Mealtime", "af_fc01.jpg"),
+    ("Fish & Chips Tartar Sauce Pasta", 11.99, "Mealtime", "af_fc02.jpg"),
+    ("Chicken Pepperoni Pizza (9 inch)", 22, "Pizza", "af_pz06.jpg"),
+    ("Beef Pepperoni Pizza (9 inch)", 22, "Pizza", "af_pz07.jpg"),
+    ("Chicken Roll Hawaii Pizza (9 inch)", 22, "Pizza", "af_pz08.jpg"),
+    ("Mushroom Cheese Pizza (9 inch)", 22, "Pizza", "af_pz09.jpg"),
+    ("Chicken Chop Pizza (9 inch)", 24, "Pizza", "af_pz10.jpg"),
+    ("Nuggets", 6, "Snacks", "af_nuggets.jpg"),
+    ("Wedges", 6, "Snacks", "af_wedges.jpg"),
+    ("Fries", 6, "Snacks", "af_fries.jpg"),
+    ("Jumbo Sausage (1 pc)", 8, "Snacks", "af_sausage.jpg"),
+    ("Hash Brown", 4, "Snacks", "af_hashbrown.jpg"),
+    ("Mushroom Soup", 6, "Snacks", "af_soup.jpg"),
+    ("Supreme Breakfast", 12, "Deluxe breakfast", "af_supreme.jpg"),
+    ("Fancy Breakfast", 9, "Deluxe breakfast", "af_fancy.jpg"),
+    ("Value Breakfast", 7, "Deluxe breakfast", "af_value.jpg"),
+    ("Oreo Toast", 5, "Deluxe breakfast", "af_oreo.jpg"),
+    ("Milo Toast", 5, "Deluxe breakfast", "af_milo.jpg"),
+    ("Pancake (honey or chocolate)", 6, "Deluxe breakfast", "af_pancake.jpg"),
+    ("Extra Cheese Sauce", 3, "Extras", "alfresco_cover.jpg"),
+    ("Extra Cheese Slice", 2, "Extras", "alfresco_cover.jpg"),
+    ("Extra Jumbo Sausage", 5, "Extras", "alfresco_cover.jpg"),
+    ("Extra Sauce", 2, "Extras", "alfresco_cover.jpg"),
+]
