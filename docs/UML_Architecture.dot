@@ -1,0 +1,45 @@
+digraph UFood {
+  graph [label="UFOOD - SARAWAK FOOD COURT - CLASS & MODULE OVERVIEW", labelloc=t, fontsize=23,
+         fontname="DejaVu Sans", fontcolor="#351a38", bgcolor="#ffffff", pad="0.35", nodesep="0.45", ranksep="0.70", splines=ortho];
+  node [shape=record, fontname="DejaVu Sans", fontsize=11, color="#9fc6c4", fontcolor="#351a38", style="rounded,filled", fillcolor="#f2f7f8", margin="0.15,0.11"];
+  edge [color="#5a9390", arrowsize=0.7, penwidth=1.5, fontname="DejaVu Sans", fontsize=9];
+
+  subgraph cluster_ui {
+    label="INTERFACES"; color="#cadde0"; style="rounded";
+    console [label="{ConsoleApp (text menu)|+ run()\l+ create_order()\l+ pay_and_confirm()\l}"];
+    web [label="{UFoodWeb (HTTP)|+ start()\l+ stop()\l+ dispatch()\l}"];
+  }
+  subgraph cluster_rules {
+    label="BUSINESS RULES"; color="#cadde0"; style="rounded";
+    service [fillcolor="#e4f2ef", color="#6d2b69", label="{UFoodService|+ register()\l+ start_order()\l+ create_payment()\l+ place_order()\l+ buyer_summary()\l}"];
+    customer [label="{Customer|− _name\l− _user_id\l− _loyalty_points\l+ discount_rate()\l}"];
+    student [label="{Student|+ discount_rate()\l}"];
+    order [label="{Order|− _status\l+ add_item()\l+ redeem()\l+ set_payment()\l+ confirm()\l}"];
+    food [label="{FoodItem|− _name\l− _price\l+ validate_price() [static]\l}"];
+    reward [label="{Reward|− _name\l− _points_cost\l+ value()\l}"];
+  }
+  subgraph cluster_stalls {
+    label="STALLS"; color="#cadde0"; style="rounded";
+    stall [fillcolor="#fef4e3", color="#d7ab5e", label="{FoodStall «abstract»|+ prepare_order() [abstract]\l+ specialty() [abstract]\l+ create_sample_stall() [class]\l}"];
+    noodle [label="NoodleStall"]; west [label="WesternStall"];
+    yatts [label="YattsKitchenStall"]; pakabu [label="PakAbuWesternStall"]; alfresco [label="AlfrescoCornerStall"];
+  }
+  subgraph cluster_payment {
+    label="PAYMENT"; color="#cadde0"; style="rounded";
+    pay [fillcolor="#fef4e3", color="#d7ab5e", label="{Payment «abstract»|− _amount\l− _status\l+ pay() [abstract]\l+ describe() [abstract]\l+ create() [class]\l}"];
+    card [label="{CardPayment|− _card_number\l− _bank\l}"]; qr [label="{QRPayment|DuitNow QR\l}"];
+  }
+  subgraph cluster_errors {
+    label="ERRORS"; color="#cadde0"; style="rounded";
+    err [label="UFoodError"]; verr [label="ValidationError"]; oerr [label="OrderError"]; rerr [label="RewardError"];
+  }
+
+  console -> service; web -> service;
+  service -> order; service -> customer; service -> stall; service -> reward;
+  order -> food [style=dashed]; order -> reward [style=dashed]; order -> pay [style=dashed];
+  customer -> student [dir=back, arrowtail=empty];
+  stall -> noodle [arrowhead=empty]; stall -> west [arrowhead=empty];
+  noodle -> yatts [arrowhead=empty]; west -> pakabu [arrowhead=empty]; west -> alfresco [arrowhead=empty];
+  pay -> card [arrowhead=empty]; pay -> qr [arrowhead=empty];
+  err -> verr [arrowhead=empty]; err -> oerr [arrowhead=empty]; err -> rerr [arrowhead=empty];
+}
